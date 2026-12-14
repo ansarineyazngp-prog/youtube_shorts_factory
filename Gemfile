@@ -21,7 +21,7 @@ gem "thruster", require: false
 gem "image_processing", "~> 1.2"
 
 # YouTube Shorts Automation & AI Pipeline
-gem "google-apis-youtube_v3", "~> 0.53"
+gem "google-apis-youtube_v3", "~> 0.74"
 gem "googleauth", "~> 1.13"
 gem "dotenv-rails", groups: [:development, :test]
 
